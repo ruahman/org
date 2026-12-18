@@ -1,29 +1,130 @@
-* Spanish Vocabulary
 
-** Hola                                                               :drill:
-SCHEDULED: <2026-09-16 Wed>
+* Spanish
+
+
+** applying makeup
 :PROPERTIES:
-:DRILL_CARD_TYPE: twosided
-:ID:       87efb7c3-f24d-4d37-9e1f-b98fd217252f
-:DRILL_LAST_INTERVAL: 4.14
-:DRILL_REPEATS_SINCE_FAIL: 2
-:DRILL_TOTAL_REPEATS: 1
-:DRILL_FAILURE_COUNT: 0
-:DRILL_AVERAGE_QUALITY: 5.0
-:DRILL_EASE: 2.6
-:DRILL_LAST_QUALITY: 5
-:DRILL_LAST_REVIEWED: [2026-09-12 Sat 20:18]
+:ID:       7d7f7e45-bfbf-4134-a73b-fc3eaea96129
+:END:
+:SRSITEMS:
+#+NAME: srsitem:7d7f7e45-bfbf-4134-a73b-fc3eaea96129::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T14:40:50Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T14:40:50Z |        |           |            |       |
 :END:
 
-*** Spanish
-   Hola
+maquillando
 
-*** English
-   Hello
+** digestible
+:PROPERTIES:
+:ID:       d95b5c33-8fea-4beb-a1f9-fbfedfe2ec2a
+:END:
+:SRSITEMS:
+#+NAME: srsitem:d95b5c33-8fea-4beb-a1f9-fbfedfe2ec2a::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T14:50:23Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T14:50:23Z |        |           |            |       |
+:END:
 
-*** Example
-   Hola mundo
+digerible
 
-*** Notes
-   test
+** overwhelmed
+:PROPERTIES:
+:ID:       2b44d2ef-8fb9-43c1-95ae-b9542590d085
+:END:
+:SRSITEMS:
+#+NAME: srsitem:2b44d2ef-8fb9-43c1-95ae-b9542590d085::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T14:53:23Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T14:53:23Z |        |           |            |       |
+:END:
+
+agobiado
+
+** orchestrate
+:PROPERTIES:
+:ID:       14be8865-3bff-461f-bc2a-57ccfc4e8222
+:END:
+:SRSITEMS:
+#+NAME: srsitem:14be8865-3bff-461f-bc2a-57ccfc4e8222::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T15:00:09Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T15:00:09Z |        |           |            |       |
+:END:
+
+orquestamos
+
+** to bet
+:PROPERTIES:
+:ID:       5b08db0a-816d-476c-8934-7c7a4414c35d
+:END:
+:SRSITEMS:
+#+NAME: srsitem:5b08db0a-816d-476c-8934-7c7a4414c35d::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T15:16:41Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T15:16:41Z |        |           |            |       |
+:END:
+
+apostrar
+
+** lever,handle
+:PROPERTIES:
+:ID:       0b29e1dc-7b75-4236-b9c6-dd3ddf8c98f8
+:END:
+:SRSITEMS:
+#+NAME: srsitem:0b29e1dc-7b75-4236-b9c6-dd3ddf8c98f8::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T15:17:52Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T15:17:52Z |        |           |            |       |
+:END:
+
+palanca
+
+** tendencies
+:PROPERTIES:
+:ID:       c395982f-7159-4413-9802-c3c8f2a58248
+:END:
+:SRSITEMS:
+#+NAME: srsitem:c395982f-7159-4413-9802-c3c8f2a58248::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T15:43:13Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T15:43:13Z |        |           |            |       |
+:END:
+
+tendencias
+
+** break down, decompose
+:PROPERTIES:
+:ID:       dd722d2b-6c60-4ff6-9da9-b56a08e800fb
+:END:
+:SRSITEMS:
+#+NAME: srsitem:dd722d2b-6c60-4ff6-9da9-b56a08e800fb::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T15:57:52Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T15:57:52Z |        |           |            |       |
+:END:
+
+descomponer
+
+** dark, gloomy, murky
+:PROPERTIES:
+:ID:       dae7e68a-884f-413e-932b-0712bde1fc6e
+:END:
+:SRSITEMS:
+#+NAME: srsitem:dae7e68a-884f-413e-932b-0712bde1fc6e::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T16:02:46Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T16:02:46Z |        |           |            |       |
+:END:
+
+tenebroso
 

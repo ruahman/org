@@ -1,0 +1,39 @@
+#+TODO: REPEAT(r) TODO(t!) NEXT(n!) PAUSE(p@/!) BACKLOG(b@/!) | DONE(d@) CANCLED(c@)
+#+TAGS: @work(w) @ministry(m) @personal(p)
+#+PROPERTY: STORY_POINTS_ALL 1 2 3 5 8 13
+
+* Todos
+
+** TODO Doctors Visit                                            :@personal:
+SCHEDULED: <2026-12-21 lun 10:00>
+:PROPERTIES:
+:STORY_POINTS: 2
+:END:
+
+** TODO Ministerial Servants school                              :@ministry:
+SCHEDULED: <2027-01-24 dom 08:30>
+
+** TODO Prayer                                                   :@ministry:
+SCHEDULED: <2026-12-23 mié 19:00>
+
+** TODO Reader                                                   :@ministry:
+SCHEDULED: <2026-12-30 mié 19:00>
+
+** TODO Starting a Conversation                                  :@ministry:
+SCHEDULED: <2027-01-13 mié 19:00>
+
+** TODO Treasures                                                :@ministry:
+SCHEDULED: <2027-02-24 mié 19:00>
+
+** TODO Pioneer Meeting                                          :@ministry:
+SCHEDULED: <2027-01-02 sáb 13:00>
+
+** TODO Investigate stable coin issues [2/3]                   :breez:@work:
+SCHEDULED: <2026-12-16 mié>
+:PROPERTIES:
+:STORY_POINTS: 2
+:END:
+
+- [X] put console.log for moonpay link
+- [X] investigate Flashnet error
+- [ ] get ui to match lovable

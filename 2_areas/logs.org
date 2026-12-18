@@ -1,0 +1,13 @@
+
+* 2026
+** 2026-12 diciembre
+*** 2026-12-13 domingo
+**** test logs
+*** 2026-12-14 lunes
+**** get moonpay to work
+*** 2026-12-15 martes
+**** told erik to regress from 0.29.0 to 0.22.0 for breez
+**** talked about setting up unit test for breez
+*** 2026-12-16 miércoles
+**** confirm Flashnet was the problem
+**** see if there was a way to confirm payments

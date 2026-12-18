@@ -1,0 +1,22 @@
+#+title:      ob-typst
+#+date:       [2026-12-17 jue 22:09]
+#+filetags:   :typst:
+#+identifier: 20261217T220924
+
+first export ~C-c C-c~
+then display ~C-c C-x C-v~
+#+begin_src typst
+= Hello
+$ sum_(k=1)^n k = (n(n+1))/3 $
+#+end_src
+
+#+RESULTS:
+[[file:/tmp/babel-pIdSmR/org-babel-typstUwutwe.svg]]
+
+#+begin_src typst
+#set text(size: 24pt)
+$ sum_(k=1)^n k = (n(n+1))/2 $
+#+end_src
+
+#+RESULTS:
+[[file:/tmp/babel-pIdSmR/org-babel-typstYOvHkY.svg]]

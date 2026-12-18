@@ -1,18 +1,229 @@
-l#+TITLE: org-mode
+#+TITLE: org-mode
 #+DATE: [2026-08-01 Sat 21:26]
 #+FILETAGS: :emacs:org:
 #+identifier: 20260801T212600
 
-https://orgmode.org/worg/org-tutorials/org4beginners.html
 
-https://github.com/james-stoup/emacs-org-mode-tutorial
+A workflow is the sum of all the steps you take to complete a task.
+a workflow is the sum of steps you take to finish a task.
 
-https://orgmode.org/worg/org-tutorials/orgtutorial_dto.html
+#+begin_src emacs-lisp
+;; Must do this so the agenda knows where to look for my files
+(setq org-agenda-files '("~/org"))
+
+;; When a TODO is set to a done state, record a timestamp
+(setq org-log-done 'time)
+
+;; Follow the links
+(setq org-return-follows-link  t)
+
+;; Associate all org files with org mode
+(add-to-list 'auto-mode-alist '("\\.org\\'" . org-mode))
+
+;; Make the indentation look nicer
+(add-hook 'org-mode-hook 'org-indent-mode)
+#+end_src
+
+setup work log, datetree datastructure
+#+begin_src emacs-lisp
+(setq org-capture-templates
+      '(    
+        ("w" "Work Log Entry"
+         entry (file+datetree "~/org/work-log.org")
+         "* %?"
+         :empty-lines 0)
+        ))
+  #+end_src
+
+simple notes
+#+begin_src emacs-lisp
+(setq org-capture-templates
+      '(    
+        ("n" "Note"
+         entry (file+headline "~/org/notes.org" "Random Notes")
+         "** %?"
+         :empty-lines 0)
+        ))
+  #+end_src
+
+general todo
+#+begin_src emacs-lisp
+(setq org-capture-templates
+      '(    
+        ("g" "General To-Do"
+         entry (file+headline "~/org/todos.org" "General Tasks")
+         "* TODO [#B] %?\n:Created: %T\n "
+         :empty-lines 0)
+      ))
+  #+end_src
+
+custom todo states
+#+begin_src emacs-lisp
+;; TODO states
+(setq org-todo-keywords
+      '((sequence "TODO(t)" "PLANNING(p)" "IN-PROGRESS(i@/!)" "VERIFYING(v!)" "BLOCKED(b@)"  "|" "DONE(d!)" "OBE(o@!)" "WONT-DO(w@/!)" )
+        ))
+  #+end_src
+
+  add this to your document if you want to customize your todo states
+  ~#+TODO: TODO IN-PROGRESS WAITING DONE~
+
+  if you want to configure to do stated for all org-mode
+  ,#+begin_src emacs-lisp
+  (setq org-todo-keywords
+    '((sequence "TODO" "IN-PROGRESS" "WAITING" "DONE")))
+#+end_src
+
+add color to todo state
+#+begin_src emacs-lisp
+;; TODO colors
+(setq org-todo-keyword-faces
+      '(
+        ("TODO" . (:foreground "GoldenRod" :weight bold))
+        ("PLANNING" . (:foreground "DeepPink" :weight bold))
+        ("IN-PROGRESS" . (:foreground "Cyan" :weight bold))
+        ("VERIFYING" . (:foreground "DarkOrange" :weight bold))
+        ("BLOCKED" . (:foreground "Red" :weight bold))
+        ("DONE" . (:foreground "LimeGreen" :weight bold))
+        ("OBE" . (:foreground "LimeGreen" :weight bold))
+        ("WONT-DO" . (:foreground "LimeGreen" :weight bold))
+        ))
+  #+end_src
+
+meetings capture template
+#+begin_src emacs-lisp
+(setq org-capture-templates
+      '(    
+        ("m" "Meeting"
+         entry (file+datetree "~/org/meetings.org")
+         "* %? :meeting:%^g \n:Created: %T\n** Attendees\n*** \n** Notes\n** Action Items\n*** TODO [#A] "
+         :tree-type week
+         :clock-in t
+         :clock-resume t
+         :empty-lines 0)
+        ))
+  #+end_src
+
+add tags
+#+begin_src emacs-lisp
+;; Tags
+(setq org-tag-alist '(
+                      ;; Ticket types
+                      (:startgroup . nil)
+                      ("@bug" . ?b)
+                      ("@feature" . ?u)
+                      ("@spike" . ?j)                      
+                      (:endgroup . nil)
+
+                      ;; Ticket flags
+                      ("@write_future_ticket" . ?w)
+                      ("@emergency" . ?e)
+                      ("@research" . ?r)
+
+                      ;; Meeting types
+                      (:startgroup . nil)
+                      ("big_sprint_review" . ?i)
+                      ("cents_sprint_retro" . ?n)
+                      ("dsu" . ?d)
+                      ("grooming" . ?g)
+                      ("sprint_retro" . ?s)
+                      (:endgroup . nil)
+
+                      ;; Code TODOs tags
+                      ("QA" . ?q)
+                      ("backend" . ?k)
+                      ("broken_code" . ?c)
+                      ("frontend" . ?f)
+
+                      ;; Special tags
+                      ("CRITICAL" . ?x)
+                      ("obstacle" . ?o)
+
+                      ;; Meeting tags
+                      ("HR" . ?h)
+                      ("general" . ?l)
+                      ("meeting" . ?m)
+                      ("misc" . ?z)
+                      ("planning" . ?p)
+
+                      ;; Work Log Tags
+                      ("accomplishment" . ?a)
+                      ))
+  #+end_src
 
 
-org mode is for keeping notes, maintaining TODO lists, project planning
+  org mode is for keeping notes, maintaining TODO lists, project planning using plain text
+
+  to make emacs to understand that this is an org document
+
+  to use org-mode on any file
+  ~MY PROJECT -*- mode: org -*-~
+
+  setup org-mode in emacs
+  #+begin_src emacs-lisp
+    ;;;;Org mode configuration
+    ;; Enable Org mode
+    (require 'org)
+    ;; Make Org mode work with files ending in .org
+    ;; (add-to-list 'auto-mode-alist '("\\.org$" . org-mode))
+    ;; The above is the default in recent emacsen
+#+end_src
+
+configure org-agenda
+#+begin_src emacs-lisp
+(custom-set-variables
+    '(org-agenda-files (quote ("~/Documents/Projects/org4beginners/2.org"
+   "~/Documents/Projects/org4beginners/1.org"))))
+#+end_src
+
+setup tag, tags are used to organize headlines
+#+TAGS: { @OFFICE(o) @HOME(h) } COMPUTER(c) PHONE(p) READING(r)
+
+add tags in emacs config
+#+begin_src emacs-lisp
+(setq org-tag-alist '(("@work" . ?w) ("@home" . ?h) ("laptop" . ?l)))
+#+end_src
+
+agenda view is for two things. to view things with a timestamp and to view item with TODO
+
+~C-c a~ go to agenda view
+
+~C-c a a~ only things with timestamps show up here.
+
+~C-c a t~ (List all TODO entries) : show all todos
+
+ you must set the variable org-agenda-files so that org-mode will know which files to search for TODOs and scheduled items.
+#+begin_src emacs-lisp
+(setq org-agenda-files (list "~/org/work.org"
+                             "~/org/school.org" 
+                             "~/org/home.org"))
+#+end_src
+
+Press ~C-c a t~ to enter the global todo list.
+Org-mode will scan the files in org-agenda-files and present a listing of all the open TODO items
+
+hit ~C-c a a~ for org-agenda. A display of this week's scheduled items are displayed:
 
 
+hide stars for headline
+~#+STARTUP: hidestars~
+
+custom todos
+~#+SEQ_TODO: NEXT(n) TODO(t) WAITING(w) SOMEDAY(s) PROJ(p) | DONE(d) CANCELLED(c)~
+
+create repeat state
+~#+SEQ_TODO: REPEAT(r) NEXT(n) TODO(t)....~
+
+~+1w~ : is once done go to next week
+~++1w~ : once is done go to the next week in the future
+~.+1w~ : once is done just add another week the day it was marked a done
+
+tags are lables for headlines
+~#+TAGS: PHONE(o) COMPUTER(c) SHOPPING(s) URGENT(u)~
+
+To enable logging to the logbook drawer
+you need to customize the variable ~org-log-into-drawer~ and set it to “t”.
+Then all logging goes into the drawer called LOGBOOK.
 
 * key
 | key                | command                             | description                                      |
@@ -33,10 +244,10 @@ org mode is for keeping notes, maintaining TODO lists, project planning
 | C-c C-d            | deadline                            | add deadline to headline                         |
 | C-c C-s            | schedule                            | add schedule to headline                         |
 | Shift-Tab          | toogle all headlines                |                                                  |
-| Shift-<left right> | move cycle through todos            |                                                  |
+| Shift-<left right> | move cycle through todos state      |                                                  |
 | M-org-agenda       | org agenda view                     |                                                  |
 | M-org-agenda-list  | list tasks scheduled                |                                                  |
-| C-c C-q            | create tag                          |                                                  |
+| C-c C-q            | tag headline                        |                                                  |
 | C-c C-x p          | add property                        |                                                  |
 | C-c C-w            | refile                              | move block under another headline                |
 | C-c C-z            | log                                 |                                                  |
@@ -44,6 +255,11 @@ org mode is for keeping notes, maintaining TODO lists, project planning
 | C-c C-x C-o        | clock out                           |                                                  |
 | TAB                | toogle fold to headline             |                                                  |
 | S-TAB              | toogle fold to all healines         |                                                  |
+| C-c a              | org agenda                          | org agenda                                       |
+| C-c .              | date                                | add date to todo                                 |
+| C-u C-c .          | date-time                           | add date and time                                |
+| C-c C-c            | tag                                 | add tag to headline                              |
+| C-c C-x a          | archive                             | add archive tag to headline                      |
 
 * markup                                                    :anything:hidden:
 
@@ -57,7 +273,7 @@ org mode is for keeping notes, maintaining TODO lists, project planning
 =verbetum=
 +strikthrough+
 
-* bullit                                                     :archive:hidden:
+* indent                                                     :archive:hidden:
 
 as;ldkfjasf
 ** test 23

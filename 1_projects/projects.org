@@ -1,3 +1,52 @@
+#+TODO: PROJECT(p!) TODO(t!) NEXT(n!) WAITING(w@/!) BACKLOG(b@/!) | DONE(d@/!) CANCLED(c@/!)
+#+TAGS: @work(w) @ministry(m) @personal(p)
+#+PROPERTY: STORY_POINTS_ALL 1 2 3 5 8 13
 
 * Projects
  
+** PROJECT Harbor App [0/9]                                      :@ministry:
+
+*** TODO Setup SST
+
+*** TODO Review COUCHDB
+
+*** TODO Review POUCHDB
+
+*** TODO Setup PWA
+
+*** TODO Setup design with Claude Design
+
+*** TODO Review Vite+
+
+*** TODO Review SolidJS 
+
+*** TODO Review Tanstack Router
+
+*** TODO Setup Leafletjs
+
+** PROJECT Emacs [0/5]                                           :@personal:
+
+*** TODO setup org-mode
+
+*** TODO setup org-roam
+
+*** TODO setup org-srs
+
+*** TODO setup markdown
+
+*** TODO setup denote
+** PROJECT Electronics                                           :@personal:
+:LOGBOOK:
+- State "PROJECT"    from              [2026-12-14 lun 22:54]
+:END:
+
+** PROJECT Music                                                 :@personal:
+:LOGBOOK:
+- State "PROJECT"    from              [2026-12-14 lun 22:56]
+:END:
+
+** PROJECT Art                                                   :@personal:
+:LOGBOOK:
+- State "PROJECT"    from              [2026-12-14 lun 22:56]
+:END:
+

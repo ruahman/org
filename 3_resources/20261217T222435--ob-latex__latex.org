@@ -1,0 +1,44 @@
+#+title:      ob-latex
+#+date:       [2026-12-17 jue 22:24]
+#+filetags:   :latex:
+#+identifier: 20261217T222435
+
+#+begin_src latex :results file graphics :file sum1.png :fit yes
+\frac{1}{2} \sum_{i=1}^n x_i
+#+end_src
+
+#+RESULTS:
+[[file:sum1.png]]
+
+#+begin_src latex :results file graphics :file sum2.png :fit yes
+$\frac{1}{2} \sum_{i=1}^n x_i$
+#+end_src
+
+#+RESULTS:
+[[file:sum2.png]]
+
+render ~C-c C-c~
+display ~C-c C-x C-v~
+#+begin_src latex :file eq-bayes.png :results graphics file :fit yes :border 4pt
+$\[
+  P(A \mid B) = \frac{P(B \mid A)P(A)}{P(B)}
+$\]
+#+end_src
+
+#+RESULTS:
+[[file:eq-bayes.png]]
+
+render ~C-c C-c~
+display ~C-c C-x C-v~
+#+begin_src latex :file eq-bayes.png :results graphics file :fit yes :imdensity 900
+$\[
+  P(A \mid B) = \frac{P(B \mid A)P(A)}{P(B)}
+$\]
+#+end_src
+
+#+RESULTS:
+[[file:eq-bayes.png]]
+
+
+
+

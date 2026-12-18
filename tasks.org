@@ -1,7 +1,0 @@
-#+TODO: REPEAT(r) BACKLOG(b) TODO(t) NEXT(n) WAITING(w) | DONE(d!) CANCLED(d!)
-
-* tasks
-
-** TODO Doctors
-SCHEDULED: <2026-12-21 Mon 10:30>
-

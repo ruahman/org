@@ -1,61 +1,59 @@
+
 * Vocabulary
 
-** preeminent                                                         :drill:
-SCHEDULED: <2026-09-16 Wed>
+** a word, phrase, or expression that has the same or nearly the same meaning
 :PROPERTIES:
-:DRILL_CARD_TYPE: twosided
-:CREATED: [2026-09-12 Sat 18:51]
-:ID:       4b938e83-505f-4acd-a034-54e127f5e613
-:DRILL_LAST_INTERVAL: 4.0
-:DRILL_REPEATS_SINCE_FAIL: 2
-:DRILL_TOTAL_REPEATS: 1
-:DRILL_FAILURE_COUNT: 0
-:DRILL_AVERAGE_QUALITY: 4.0
-:DRILL_EASE: 2.5
-:DRILL_LAST_QUALITY: 4
-:DRILL_LAST_REVIEWED: [Y-09-12 Sat 18:%]
+:ID:       aa4104f2-17b2-4a2c-8f85-3c0c4308727b
+:END:
+:SRSITEMS:
+#+NAME: srsitem:aa4104f2-17b2-4a2c-8f85-3c0c4308727b::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T14:42:48Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T14:42:48Z |        |           |            |       |
 :END:
 
-*** Word
-   preeminent
+synonym
 
-*** Back
-   greatest in importance,degree,significance or achievement
-
-*** Example
-   the preeminent repositories of Golden Age Spanish art
-
-** exhortation                                                        :drill:
+** buried or overpowered
 :PROPERTIES:
-:DRILL_CARD_TYPE: twosided
+:ID:       63c8d0ab-9191-41b1-a993-cd0ae8d46e4c
+:END:
+:SRSITEMS:
+#+NAME: srsitem:63c8d0ab-9191-41b1-a993-cd0ae8d46e4c::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T14:55:05Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T14:55:05Z |        |           |            |       |
 :END:
 
-*** Word
-   exhortation
+overwhelmed
 
-*** Back
-   strong, earnest urging or encouragement to do something
-
-*** Example
-   The coach's exhortation stirred the team's spirit
-
-*** Notes
-   aims to move or motivate the listener
-
-** discernment                                                        :drill:
+** placed underground and covered over
 :PROPERTIES:
-:DRILL_CARD_TYPE: twosided
+:ID:       46a326f4-3778-4802-8c16-cf2fa11ee1bd
+:END:
+:SRSITEMS:
+#+NAME: srsitem:46a326f4-3778-4802-8c16-cf2fa11ee1bd::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T14:57:12Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T14:57:12Z |        |           |            |       |
 :END:
 
-*** Word
-   discernment
-   
-*** Back
-   the power or faculty of the mind by which it distinguishes one thing from another
+buried
 
-*** Example
-   The manager's discernment in hiring led her to select candidates who not only had strong technical skills but also demonstrated genuine integrity and teamwork.
+** arrange, cordinate, organize people, events, or music so that they work together toward a specific result
+:PROPERTIES:
+:ID:       202956f1-c43e-455b-9aa1-caf42e7ad450
+:END:
+:SRSITEMS:
+#+NAME: srsitem:202956f1-c43e-455b-9aa1-caf42e7ad450::card::back
+| ! | timestamp            | rating | stability | difficulty | state |
+|---+----------------------+--------+-----------+------------+-------|
+|   | 2026-12-16T15:03:47Z |        |       0.0 |        0.0 | :new  |
+| * | 2026-12-16T15:03:47Z |        |           |            |       |
+:END:
 
-*** Notes
-   
+orchestrate
 

@@ -1,0 +1,18 @@
+#+TODO: REPEAT(r) TODO(t!) NEXT(n!) PROJECT(p!) WAITING(w@/!) BACKLOG(b@/!) | DONE(d@/!) CANCLED(c@/!)
+#+TAGS: @work(w) @ministry(m) @personal(p)
+#+PROPERTY: STORY_POINTS_ALL 1 2 3 5 8 13
+
+* Inbox
+
+** odin
+
+** golang
+
+** zig
+
+** raspberry pi
+
+** asm
+
+** c_lang
+

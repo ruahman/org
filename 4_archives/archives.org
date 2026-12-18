@@ -1,0 +1,35 @@
+* Todos
+
+** NEXT figure out what is wrong with creating a moonpay link [3/4] :ARCHIVE:
+:LOGBOOK:
+- Note taken on [2026-12-14 lun 14:19] \\
+  it looks like api is being setup in regtest?
+  confirming
+:END:
+
+- [X] setup breakpoint where sdk is initialized
+- [X] confirm if mainnet is used
+- [X] write message to breez
+  - [X] findout what you call creating a link for moonpay
+- [ ] deploy
+
+  
+*** Email to breez
+
+Hello, I'm using an API key associated with diego@velascommerce.com.
+
+We are trying to create a provider URL for moonpay so that our clients can fund their wallet.
+
+this the function we have for creating the provider URL for moonpay. 
+
+#+begin_src typescript
+buyBitcoinWithMoonpay: (amountSats: number, redirectUrl: string): Promise<BuyBitcoinResponse> =>
+        sdk.buyBitcoin({ type: 'moonpay', lockedAmountSat: amountSats, redirectUrl }),
+#+end_src
+
+once the function
+
+I am receiving this message when trying to create a link to fund with moonpay.
+~Failed to start MoonPay purchase: Error: Error: Failed to create buy bitcoin URL: status: PermissionDenied, message: "client certificate required", details: [], metadata: MetadataMap { headers: {"content-type": "application/grpc-web+proto"} }~
+
+* Projects

@@ -5,6 +5,8 @@
 
 SST is a framework that makes it easy to build modern full-stack application on your own infrastructure.
 
+CDK is for infrastructure but SST is geared toward full stack applications
+
 you entire app is defined in code - in a single =sst.config.ts= file.
 this include databases, buckets, queues, Stripe webhooks, etc
 

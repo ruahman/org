@@ -1,7 +1,7 @@
 +++
 title      = "nmap"
 date       = 2026-10-05T10:54:01-04:00
-tags       = ["hacking"]
+tags       = ["hacking", "raspberrypi", "wifi"]
 identifier = "20261005T105401"
 +++
 

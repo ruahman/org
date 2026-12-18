@@ -166,3 +166,22 @@ so like websites
 
 ~org-roam-ref-add~  add a ref
 ~org-roam-ref-remove~ remove ref
+
+* org-roam-display-template
+
+#+begin_src emacs-lisp
+(setq org-roam-node-display-template
+      (concat "${title:*} "
+              (propertize "${tags:10}" 'face 'org-tag)))
+#+end_src
+
+* when to cache
+By default, Org-roam is eager in caching:
+each time an Org-roam file is modified and saved,
+it updates the database for the corresponding file.
+
+* org-roam buffer
+Org-roam provides the Org-roam buffer:
+an interface to view relationships with other notes (backlinks, reference links, unlinked references etc.).
+
+org-roam-buffer-toggle: Launch an Org-roam buffer that tracks the node currently at point.

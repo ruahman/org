@@ -1,0 +1,149 @@
+
+* Spanish
+
+
+** applying makeup
+:PROPERTIES:
+:ID:       7d7f7e45-bfbf-4134-a73b-fc3eaea96129
+:END:
+:SRSITEMS:
+#+NAME: srsitem:7d7f7e45-bfbf-4134-a73b-fc3eaea96129::card::back
+| ! | timestamp            | rating |         stability |         difficulty | state     |
+|---+----------------------+--------+-------------------+--------------------+-----------|
+|   | 2026-12-16T14:40:50Z |        |               0.0 |                0.0 | :new      |
+|   | 2026-12-17T03:53:47Z | :hard  |            1.2931 |  5.112170705601055 | :learning |
+|   | 2026-12-17T03:55:35Z | :easy  | 2.298151361796992 | 3.4698859282580456 | :review   |
+| * | 2026-12-19T03:55:35Z |        |                   |                    |           |
+:END:
+
+maquillando
+
+** digestible
+:PROPERTIES:
+:ID:       d95b5c33-8fea-4beb-a1f9-fbfedfe2ec2a
+:END:
+:SRSITEMS:
+#+NAME: srsitem:d95b5c33-8fea-4beb-a1f9-fbfedfe2ec2a::card::back
+| ! | timestamp            | rating |           stability |       difficulty | state     |
+|---+----------------------+--------+---------------------+------------------+-----------|
+|   | 2026-12-16T14:50:23Z |        |                 0.0 |              0.0 | :new      |
+|   | 2026-12-17T03:54:01Z | :again |               0.212 |           6.4133 | :learning |
+|   | 2026-12-17T03:55:16Z | :good  | 0.24668918777567272 |        6.4078867 | :learning |
+|   | 2026-12-17T03:55:47Z | :easy  |  0.4889208382845386 | 5.19856982761978 | :review   |
+| * | 2026-12-18T03:55:47Z |        |                     |                  |           |
+:END:
+
+digerible
+
+** overwhelmed
+:PROPERTIES:
+:ID:       2b44d2ef-8fb9-43c1-95ae-b9542590d085
+:END:
+:SRSITEMS:
+#+NAME: srsitem:2b44d2ef-8fb9-43c1-95ae-b9542590d085::card::back
+| ! | timestamp            | rating |          stability |        difficulty | state     |
+|---+----------------------+--------+--------------------+-------------------+-----------|
+|   | 2026-12-16T14:53:23Z |        |                0.0 |               0.0 | :new      |
+|   | 2026-12-17T03:54:16Z | :good  |             2.3065 | 2.118103970459015 | :learning |
+|   | 2026-12-17T03:55:38Z | :easy  | 3.9460540679694778 |               1.0 | :review   |
+| * | 2026-12-21T03:55:38Z |        |                    |                   |           |
+:END:
+
+agobiado
+
+** orchestrate
+:PROPERTIES:
+:ID:       14be8865-3bff-461f-bc2a-57ccfc4e8222
+:END:
+:SRSITEMS:
+#+NAME: srsitem:14be8865-3bff-461f-bc2a-57ccfc4e8222::card::back
+| ! | timestamp            | rating |           stability |    difficulty | state     |
+|---+----------------------+--------+---------------------+---------------+-----------|
+|   | 2026-12-16T15:00:09Z |        |                 0.0 |           0.0 | :new      |
+|   | 2026-12-17T03:54:23Z | :again |               0.212 |        6.4133 | :learning |
+|   | 2026-12-17T03:55:31Z | :easy  | 0.42437996387663374 | 5.20579200022 | :review   |
+| * | 2026-12-18T03:55:31Z |        |                     |               |           |
+:END:
+
+orquestamos
+
+** to bet
+:PROPERTIES:
+:ID:       5b08db0a-816d-476c-8934-7c7a4414c35d
+:END:
+:SRSITEMS:
+#+NAME: srsitem:5b08db0a-816d-476c-8934-7c7a4414c35d::card::back
+| ! | timestamp            | rating |         stability |         difficulty | state     |
+|---+----------------------+--------+-------------------+--------------------+-----------|
+|   | 2026-12-16T15:16:41Z |        |               0.0 |                0.0 | :new      |
+|   | 2026-12-17T03:54:34Z | :hard  |            1.2931 |  5.112170705601055 | :learning |
+|   | 2026-12-17T03:55:37Z | :easy  | 2.298151361796992 | 3.4698859282580456 | :review   |
+| * | 2026-12-19T03:55:37Z |        |                   |                    |           |
+:END:
+
+apostrar
+
+** lever,handle
+:PROPERTIES:
+:ID:       0b29e1dc-7b75-4236-b9c6-dd3ddf8c98f8
+:END:
+:SRSITEMS:
+#+NAME: srsitem:0b29e1dc-7b75-4236-b9c6-dd3ddf8c98f8::card::back
+| ! | timestamp            | rating |           stability |    difficulty | state     |
+|---+----------------------+--------+---------------------+---------------+-----------|
+|   | 2026-12-16T15:17:52Z |        |                 0.0 |           0.0 | :new      |
+|   | 2026-12-17T03:54:40Z | :again |               0.212 |        6.4133 | :learning |
+|   | 2026-12-17T03:55:32Z | :easy  | 0.42437996387663374 | 5.20579200022 | :review   |
+| * | 2026-12-18T03:55:32Z |        |                     |               |           |
+:END:
+
+palanca
+
+** tendencies
+:PROPERTIES:
+:ID:       c395982f-7159-4413-9802-c3c8f2a58248
+:END:
+:SRSITEMS:
+#+NAME: srsitem:c395982f-7159-4413-9802-c3c8f2a58248::card::back
+| ! | timestamp            | rating |          stability |        difficulty | state     |
+|---+----------------------+--------+--------------------+-------------------+-----------|
+|   | 2026-12-16T15:43:13Z |        |                0.0 |               0.0 | :new      |
+|   | 2026-12-17T03:54:47Z | :good  |             2.3065 | 2.118103970459015 | :learning |
+|   | 2026-12-17T03:55:42Z | :easy  | 3.9460540679694778 |               1.0 | :review   |
+| * | 2026-12-20T03:55:42Z |        |                    |                   |           |
+:END:
+
+tendencias
+
+** break down, decompose
+:PROPERTIES:
+:ID:       dd722d2b-6c60-4ff6-9da9-b56a08e800fb
+:END:
+:SRSITEMS:
+#+NAME: srsitem:dd722d2b-6c60-4ff6-9da9-b56a08e800fb::card::back
+| ! | timestamp            | rating |           stability |    difficulty | state     |
+|---+----------------------+--------+---------------------+---------------+-----------|
+|   | 2026-12-16T15:57:52Z |        |                 0.0 |           0.0 | :new      |
+|   | 2026-12-17T03:54:58Z | :again |               0.212 |        6.4133 | :learning |
+|   | 2026-12-17T03:55:33Z | :easy  | 0.42437996387663374 | 5.20579200022 | :review   |
+| * | 2026-12-18T03:55:33Z |        |                     |               |           |
+:END:
+
+descomponer
+
+** dark, gloomy, murky
+:PROPERTIES:
+:ID:       dae7e68a-884f-413e-932b-0712bde1fc6e
+:END:
+:SRSITEMS:
+#+NAME: srsitem:dae7e68a-884f-413e-932b-0712bde1fc6e::card::back
+| ! | timestamp            | rating |           stability |    difficulty | state     |
+|---+----------------------+--------+---------------------+---------------+-----------|
+|   | 2026-12-16T16:02:46Z |        |                 0.0 |           0.0 | :new      |
+|   | 2026-12-17T03:55:04Z | :again |               0.212 |        6.4133 | :learning |
+|   | 2026-12-17T03:55:34Z | :easy  | 0.42437996387663374 | 5.20579200022 | :review   |
+| * | 2026-12-18T03:55:34Z |        |                     |               |           |
+:END:
+
+tenebroso
+

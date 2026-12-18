@@ -1,10 +1,12 @@
-#+title:      test-latex
-#+date:       [2026-09-12 Sat 22:30]
+#+title:      preview
+#+date:       [2026-09-12 sáb 22:30]
 #+filetags:   :latex:
 #+identifier: 20260912T223039
 #+STARTUP: latexpreview
 
 ~M-x org-latex-preview (C-c C-x C-l)~  : render inline latex
+to undo org-latex-preview
+~C-u C-c C-x C-l~
 
 $E = mc^2$
 
