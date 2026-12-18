@@ -3,6 +3,8 @@
 #+filetags:   :typst:
 #+identifier: 20261217T220924
 
+https://github.com/Cj-bc/ob-typst
+
 first export ~C-c C-c~
 then display ~C-c C-x C-v~
 #+begin_src typst

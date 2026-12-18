@@ -3,6 +3,8 @@
 #+filetags:   :latex:
 #+identifier: 20261217T222435
 
+https://orgmode.org/worg/org-contrib/babel/languages/ob-doc-LaTeX.html
+
 #+begin_src latex :results file graphics :file sum1.png :fit yes
 \frac{1}{2} \sum_{i=1}^n x_i
 #+end_src
